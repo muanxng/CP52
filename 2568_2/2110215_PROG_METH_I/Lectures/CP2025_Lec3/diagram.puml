@@ -1,0 +1,34 @@
+@startuml
+class Circle {
+~ double r
++ double getPerimeter()
++ double getArea()
++ String toString()
+}
+
+
+abstract class AbsRectangle {
+}
+class Rectangle {
+~ double w
++ double getPerimeter()
++ double getArea()
++ String toString()
+}
+
+
+abstract class Shape {
+# String shapeName
++ {abstract}double getPerimeter()
++ {abstract}double getArea()
++ String getShapeName()
++ void setShapeName(String)
+}
+
+
+
+
+Shape <|-- Circle
+Shape <|-- AbsRectangle
+Shape <|-- Rectangle
+@enduml

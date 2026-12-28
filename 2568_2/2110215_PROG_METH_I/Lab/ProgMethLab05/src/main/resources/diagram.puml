@@ -1,0 +1,62 @@
+@startuml
+class gui.ControlPane {
+- Text gameText
+- Button newGameButton
+- Button secureModeButton
+- MineSweeperPane mineSweeperPane
+- void initializeGameText()
++ void updateGameText(String)
+- void initializeNewGameButton()
+- void initializeSecureModeButton()
+- void newGameButtonHandler()
+- void secureModeButtonHandler()
+}
+
+
+class main.Main {
++ void start(Stage)
++ {static} void main(String[])
+}
+
+class gui.ControlGridPane {
+- String miningImageURL
+- ControlPane controlPane
+}
+
+class gui.MineSweeperSquare {
+- boolean isDrawn
+- Color baseColor
+- int xPosition
+- int yPosition
+- String oURL
+- String oneURL
+- String mineURL
+- String flagURL
+- void onClickHandler()
+- void draw(Image,Color)
++ void initializeCellColor()
++ int getYPosition()
++ void setYPosition(int)
++ int getXPosition()
++ void setXPosition(int)
++ Color getBaseColor()
++ void setBaseColor(Color)
++ boolean isDrawn()
++ void setDrawn(boolean)
+}
+
+
+class gui.MineSweeperPane {
+- ArrayList<MineSweeperSquare> allCells
++ ArrayList<MineSweeperSquare> getAllCells()
+}
+
+
+
+
+javafx.scene.layout.VBox <|-- gui.ControlPane
+javafx.application.Application <|-- main.Main
+javafx.scene.layout.Pane <|-- gui.ControlGridPane
+gui.Pane <|-- gui.MineSweeperSquare
+gui.GridPane <|-- gui.MineSweeperPane
+@enduml

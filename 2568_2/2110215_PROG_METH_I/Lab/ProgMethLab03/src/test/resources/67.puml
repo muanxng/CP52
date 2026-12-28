@@ -1,0 +1,111 @@
+@startuml
+class card.type.DebuffUnitCard {
+- int debuffPower
++ int attackUnit(UnitCard)
++ int getDebuffPower()
++ void setDebuffPower(int)
+}
+
+
+abstract class card.base.UnitCard {
+- int attackPower
+- int healthPoint
++ {abstract}int attackUnit(UnitCard)
++ int attackPlayer(Player)
++ int getPower()
++ void setPower(int)
++ int getHealth()
++ void setHealth(int)
++ String toString()
+}
+
+
+class deck.Deck {
+- String name
+- int deckSize
+- Card[] deckList
++ int insertCard(Card)
++ Card removeCard(int)
++ String toString()
++ Card[] getDeckList()
++ int getDeckSize()
++ void setDeckSize(int)
++ String getName()
+}
+
+
+abstract class card.base.SpellCard {
+- boolean isBurstSpeed
++ {abstract}void castSpell(UnitCard)
++ String toString()
++ boolean isBurstSpeed()
++ void setBurstSpeed(boolean)
+}
+
+
+class card.type.LeaderUnitCard {
+- int buffPower
+- int buffHealth
++ int attackUnit(UnitCard)
++ void buffUnit(UnitCard[])
++ int getBuffHealth()
++ void setBuffHealth(int)
++ int getBuffPower()
++ void setBuffPower(int)
++ String toString()
+}
+
+
+class card.type.NormalUnitCard {
++ int attackUnit(UnitCard)
+}
+
+class card.type.DamageSpellCard {
+- int damage
++ void castSpell(UnitCard)
++ int getDamage()
++ void setDamage(int)
+}
+
+
+class card.type.VenomUnitCard {
++ int attackUnit(UnitCard)
++ int dead(Player)
+}
+
+abstract class card.base.Card {
+- String name
+- String flavorText
+- int bloodCost
++ {abstract}String toString()
++ String getName()
++ int getBloodCost()
++ String getFlavorText()
++ void setName(String)
++ void setFlavorText(String)
++ void setBloodCost(int)
++ boolean equals(UnitCard)
++ Object clone()
+}
+
+
+class card.type.BuffSpellCard {
+- int powerIncrease
++ void castSpell(UnitCard)
++ int getPowerIncrease()
++ void setPowerIncrease(int)
+}
+
+
+
+
+card.base.UnitCard <|-- card.type.DebuffUnitCard
+card.base.Card <|-- card.base.UnitCard
+card.base.Card <|-- card.base.SpellCard
+card.base.UnitCard <|-- card.type.LeaderUnitCard
+card.base.UnitCard <|-- card.type.NormalUnitCard
+card.base.SpellCard <|-- card.type.DamageSpellCard
+card.base.UnitCard <|-- card.type.VenomUnitCard
+card.base.Cloneable <|.. card.base.Card
+card.base.SpellCard <|-- card.type.BuffSpellCard
+@enduml

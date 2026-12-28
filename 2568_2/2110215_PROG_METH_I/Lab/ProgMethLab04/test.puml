@@ -1,0 +1,13 @@
+@startuml
+class entity.counter.Crate {
+- String myIngredient
++ void interact(Player)
++ String getMyIngredient()
++ void setMyIngredient(String)
+}
+
+
+
+
+entity.counter.Counter <|-- entity.counter.Crate
+@enduml
