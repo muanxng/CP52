@@ -1,0 +1,3299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<circuit>
+  <version>2</version>
+  <attributes/>
+  <visualElements>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>P5</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3800"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>reset</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3380"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Clock</elementName>
+      <elementAttributes>
+        <entry>
+          <string>runRealTime</string>
+          <boolean>true</boolean>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>clock</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3320"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>P10</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3740"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>P20</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3680"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Pcoffee</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3620"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Ptea</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3560"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Pchange</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3500"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Pnext</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3440"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Balance</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="-11560" y="-3800"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>CoffeeOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11560" y="-3740"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>TeaOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11560" y="-3680"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Change5</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>2</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="-11560" y="-3620"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Change10</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>2</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="-11560" y="-3560"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Change20</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>2</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="-11560" y="-3500"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Balance</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11560" y="-3800"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>CoffeeOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11560" y="-3740"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>TeaOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11560" y="-3680"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Change5</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11560" y="-3620"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Change10</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11560" y="-3560"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Change20</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11560" y="-3500"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>Pchange</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3500"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>Ptea</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3560"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>Pcoffee</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3620"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>P20</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3680"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>P10</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3740"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>P5</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3800"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>clock</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3320"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>reset</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3380"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>Pnext</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11760" y="-3440"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Comparator</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-11280" y="-3800"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+        <entry>
+          <string>Inputs</string>
+          <int>4</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-11180" y="-3740"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Balance</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11280" y="-3800"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>P5</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11260" y="-3720"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>46</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="-11280" y="-3780"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>CoffeeOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11260" y="-3680"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>TeaOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11260" y="-3640"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes/>
+      <pos x="-11260" y="-3680"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes/>
+      <pos x="-11260" y="-3640"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-11040" y="-3700"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-10940" y="-3780"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-10940" y="-3680"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="-10840" y="-3720"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>Add5</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10760" y="-3700"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Comparator</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-11280" y="-3540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+        <entry>
+          <string>Inputs</string>
+          <int>4</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-11180" y="-3480"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Balance</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11280" y="-3540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>P10</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11260" y="-3460"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>41</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="-11280" y="-3520"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes/>
+      <pos x="-11260" y="-3420"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes/>
+      <pos x="-11260" y="-3380"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-11040" y="-3440"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-10940" y="-3520"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-10940" y="-3420"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="-10840" y="-3460"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>Add10</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10760" y="-3440"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Comparator</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-11280" y="-3300"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+        <entry>
+          <string>Inputs</string>
+          <int>4</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-11180" y="-3240"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Balance</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11280" y="-3300"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>P20</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11260" y="-3220"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>31</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="-11280" y="-3280"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes/>
+      <pos x="-11260" y="-3180"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes/>
+      <pos x="-11260" y="-3140"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-11040" y="-3200"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-10940" y="-3280"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-10940" y="-3180"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="-10840" y="-3220"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>Add20</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10760" y="-3200"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>clock</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11260" y="-3600"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>clock</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11260" y="-3340"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>clock</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11260" y="-3100"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Comparator</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-10600" y="-3800"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+        <entry>
+          <string>Inputs</string>
+          <int>4</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-10500" y="-3740"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Balance</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10600" y="-3800"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Ptea</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10580" y="-3720"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>19</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="-10600" y="-3780"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>CoffeeOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10580" y="-3680"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>TeaOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10580" y="-3640"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes/>
+      <pos x="-10580" y="-3680"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes/>
+      <pos x="-10580" y="-3640"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-10360" y="-3700"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-10260" y="-3780"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-10260" y="-3680"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="-10160" y="-3720"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>BuyTea</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10080" y="-3700"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>clock</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10580" y="-3600"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Comparator</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-10580" y="-3520"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+        <entry>
+          <string>Inputs</string>
+          <int>4</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-10480" y="-3460"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Balance</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10580" y="-3520"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Pcoffee</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10560" y="-3440"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>24</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="-10580" y="-3500"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>CoffeeOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10560" y="-3400"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>TeaOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10560" y="-3360"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes/>
+      <pos x="-10560" y="-3400"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes/>
+      <pos x="-10560" y="-3360"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-10340" y="-3420"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-10240" y="-3500"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-10240" y="-3400"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="-10140" y="-3440"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>BuyCoffee</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10060" y="-3420"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>clock</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10560" y="-3320"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Check valid balance adding</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11360" y="-3860"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Check if enough money to buy</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-10680" y="-3860"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Pchange</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-9860" y="-3720"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>clock</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-9860" y="-3640"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-9700" y="-3720"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-9560" y="-3780"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-9560" y="-3700"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="-9460" y="-3760"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>Change</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-9340" y="-3740"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Pnext</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-9860" y="-3540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>clock</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-9860" y="-3460"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-9700" y="-3540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-9560" y="-3600"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-9560" y="-3520"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="-9460" y="-3580"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>Next</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-9340" y="-3560"/>
+    </visualElement>
+    <visualElement>
+      <elementName>RS_FF_AS</elementName>
+      <elementAttributes/>
+      <pos x="-8960" y="-3780"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Or</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+        <entry>
+          <string>Inputs</string>
+          <int>3</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-9120" y="-3720"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>reset</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-9160" y="-3720"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Next</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-9160" y="-3700"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Change</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-9160" y="-3680"/>
+    </visualElement>
+    <visualElement>
+      <elementName>RS_FF_AS</elementName>
+      <elementAttributes/>
+      <pos x="-8960" y="-3660"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>BuyTea</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-9000" y="-3780"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>BuyCoffee</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-9040" y="-3640"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-8840" y="-3780"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-8840" y="-3660"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>clock</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8920" y="-3580"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>TeaOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8740" y="-3780"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>CoffeeOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8740" y="-3660"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Check if change or next is valid</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-9920" y="-3840"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Get the output for tea and coffee</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-9220" y="-3840"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Multiplexer</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>Selector Bits</string>
+          <int>3</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-8520" y="-3780"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>0</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-8560" y="-3780"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>5</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-8560" y="-3760"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>10</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="-8560" y="-3740"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>20</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="-8560" y="-3700"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Splitter</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Input Splitting</string>
+          <string>1,1,1</string>
+        </entry>
+        <entry>
+          <string>Output Splitting</string>
+          <string>3</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8540" y="-3600"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Add5</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8540" y="-3600"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Add10</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8540" y="-3580"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Add20</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8540" y="-3560"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Add</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-8380" y="-3720"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Balance</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8380" y="-3720"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Multiplexer</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>Selector Bits</string>
+          <int>2</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-8520" y="-3520"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>0</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-8560" y="-3520"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>20</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="-8560" y="-3500"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>25</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="-8560" y="-3480"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Splitter</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Input Splitting</string>
+          <string>1,1</string>
+        </entry>
+        <entry>
+          <string>Output Splitting</string>
+          <string>2</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8540" y="-3420"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>BuyTea</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8540" y="-3420"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>BuyCoffee</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8540" y="-3400"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Balance</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8380" y="-3500"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Sub</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-8380" y="-3500"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>0</long>
+        </entry>
+      </elementAttributes>
+      <pos x="-8380" y="-3680"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>0</long>
+        </entry>
+      </elementAttributes>
+      <pos x="-8380" y="-3460"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Multiplexer</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-8280" y="-3620"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Or</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="-8400" y="-3400"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>BuyTea</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8400" y="-3400"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>BuyCoffee</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8400" y="-3360"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-8180" y="-3600"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>clock</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8540" y="-3320"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Multiplexer</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-8020" y="-3600"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>0</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-8020" y="-3560"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>Balance</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-7980" y="-3580"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Or</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="-8020" y="-3440"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Change</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8020" y="-3440"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>reset</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-7980" y="-3440"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Div</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-7780" y="-3660"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Div</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-7780" y="-3580"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Div</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-7780" y="-3500"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>20</long>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-7780" y="-3640"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>10</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="-7780" y="-3560"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>5</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+        <entry>
+          <string>intFormat</string>
+          <intFormat>dec</intFormat>
+        </entry>
+      </elementAttributes>
+      <pos x="-7780" y="-3480"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Multiplexer</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-7660" y="-3660"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>0</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-7660" y="-3620"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Multiplexer</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-7660" y="-3580"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>0</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-7660" y="-3540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Multiplexer</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-7660" y="-3500"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>0</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-7660" y="-3460"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>reset</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-7600" y="-3440"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Splitter</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Input Splitting</string>
+          <string>6</string>
+        </entry>
+        <entry>
+          <string>Output Splitting</string>
+          <string>2,4</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-7460" y="-3640"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Splitter</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Input Splitting</string>
+          <string>6</string>
+        </entry>
+        <entry>
+          <string>Output Splitting</string>
+          <string>2,4</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-7460" y="-3560"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Splitter</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Input Splitting</string>
+          <string>6</string>
+        </entry>
+        <entry>
+          <string>Output Splitting</string>
+          <string>2,4</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-7460" y="-3480"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>Change20</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-7440" y="-3640"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>Change10</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-7440" y="-3560"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>Change5</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-7440" y="-3480"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Calculate balance and get change</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-8580" y="-3840"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-7560" y="-3640"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-7560" y="-3560"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>6</int>
+        </entry>
+      </elementAttributes>
+      <pos x="-7560" y="-3480"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>CoffeeOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11260" y="-3420"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>TeaOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11260" y="-3380"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>CoffeeOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11260" y="-3180"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>TeaOut</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-11260" y="-3140"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-9820" y="-3720"/>
+    </visualElement>
+    <visualElement>
+      <elementName>D_FF</elementName>
+      <elementAttributes/>
+      <pos x="-9820" y="-3540"/>
+    </visualElement>
+  </visualElements>
+  <wires>
+    <wire>
+      <p1 x="-11080" y="-3780"/>
+      <p2 x="-10940" y="-3780"/>
+    </wire>
+    <wire>
+      <p1 x="-10880" y="-3780"/>
+      <p2 x="-10860" y="-3780"/>
+    </wire>
+    <wire>
+      <p1 x="-10400" y="-3780"/>
+      <p2 x="-10260" y="-3780"/>
+    </wire>
+    <wire>
+      <p1 x="-10200" y="-3780"/>
+      <p2 x="-10180" y="-3780"/>
+    </wire>
+    <wire>
+      <p1 x="-9720" y="-3780"/>
+      <p2 x="-9560" y="-3780"/>
+    </wire>
+    <wire>
+      <p1 x="-9500" y="-3780"/>
+      <p2 x="-9480" y="-3780"/>
+    </wire>
+    <wire>
+      <p1 x="-9000" y="-3780"/>
+      <p2 x="-8960" y="-3780"/>
+    </wire>
+    <wire>
+      <p1 x="-8900" y="-3780"/>
+      <p2 x="-8840" y="-3780"/>
+    </wire>
+    <wire>
+      <p1 x="-8780" y="-3780"/>
+      <p2 x="-8740" y="-3780"/>
+    </wire>
+    <wire>
+      <p1 x="-8560" y="-3780"/>
+      <p2 x="-8540" y="-3780"/>
+    </wire>
+    <wire>
+      <p1 x="-8540" y="-3780"/>
+      <p2 x="-8520" y="-3780"/>
+    </wire>
+    <wire>
+      <p1 x="-11260" y="-3460"/>
+      <p2 x="-11180" y="-3460"/>
+    </wire>
+    <wire>
+      <p1 x="-10860" y="-3460"/>
+      <p2 x="-10840" y="-3460"/>
+    </wire>
+    <wire>
+      <p1 x="-10500" y="-3460"/>
+      <p2 x="-10480" y="-3460"/>
+    </wire>
+    <wire>
+      <p1 x="-9860" y="-3460"/>
+      <p2 x="-9840" y="-3460"/>
+    </wire>
+    <wire>
+      <p1 x="-8540" y="-3460"/>
+      <p2 x="-8520" y="-3460"/>
+    </wire>
+    <wire>
+      <p1 x="-7580" y="-3460"/>
+      <p2 x="-7560" y="-3460"/>
+    </wire>
+    <wire>
+      <p1 x="-9840" y="-3460"/>
+      <p2 x="-9720" y="-3460"/>
+    </wire>
+    <wire>
+      <p1 x="-9720" y="-3460"/>
+      <p2 x="-9580" y="-3460"/>
+    </wire>
+    <wire>
+      <p1 x="-11220" y="-3140"/>
+      <p2 x="-11200" y="-3140"/>
+    </wire>
+    <wire>
+      <p1 x="-11260" y="-3720"/>
+      <p2 x="-11180" y="-3720"/>
+    </wire>
+    <wire>
+      <p1 x="-10860" y="-3720"/>
+      <p2 x="-10840" y="-3720"/>
+    </wire>
+    <wire>
+      <p1 x="-10580" y="-3720"/>
+      <p2 x="-10500" y="-3720"/>
+    </wire>
+    <wire>
+      <p1 x="-10180" y="-3720"/>
+      <p2 x="-10160" y="-3720"/>
+    </wire>
+    <wire>
+      <p1 x="-9480" y="-3720"/>
+      <p2 x="-9460" y="-3720"/>
+    </wire>
+    <wire>
+      <p1 x="-9160" y="-3720"/>
+      <p2 x="-9120" y="-3720"/>
+    </wire>
+    <wire>
+      <p1 x="-8540" y="-3720"/>
+      <p2 x="-8520" y="-3720"/>
+    </wire>
+    <wire>
+      <p1 x="-8320" y="-3720"/>
+      <p2 x="-8300" y="-3720"/>
+    </wire>
+    <wire>
+      <p1 x="-9760" y="-3720"/>
+      <p2 x="-9720" y="-3720"/>
+    </wire>
+    <wire>
+      <p1 x="-9860" y="-3720"/>
+      <p2 x="-9820" y="-3720"/>
+    </wire>
+    <wire>
+      <p1 x="-9720" y="-3720"/>
+      <p2 x="-9700" y="-3720"/>
+    </wire>
+    <wire>
+      <p1 x="-11200" y="-3400"/>
+      <p2 x="-11180" y="-3400"/>
+    </wire>
+    <wire>
+      <p1 x="-10960" y="-3400"/>
+      <p2 x="-10940" y="-3400"/>
+    </wire>
+    <wire>
+      <p1 x="-10520" y="-3400"/>
+      <p2 x="-10480" y="-3400"/>
+    </wire>
+    <wire>
+      <p1 x="-10280" y="-3400"/>
+      <p2 x="-10240" y="-3400"/>
+    </wire>
+    <wire>
+      <p1 x="-10180" y="-3400"/>
+      <p2 x="-10140" y="-3400"/>
+    </wire>
+    <wire>
+      <p1 x="-10360" y="-3400"/>
+      <p2 x="-10340" y="-3400"/>
+    </wire>
+    <wire>
+      <p1 x="-11200" y="-3660"/>
+      <p2 x="-11180" y="-3660"/>
+    </wire>
+    <wire>
+      <p1 x="-10960" y="-3660"/>
+      <p2 x="-10940" y="-3660"/>
+    </wire>
+    <wire>
+      <p1 x="-10520" y="-3660"/>
+      <p2 x="-10500" y="-3660"/>
+    </wire>
+    <wire>
+      <p1 x="-10280" y="-3660"/>
+      <p2 x="-10260" y="-3660"/>
+    </wire>
+    <wire>
+      <p1 x="-9000" y="-3660"/>
+      <p2 x="-8960" y="-3660"/>
+    </wire>
+    <wire>
+      <p1 x="-8900" y="-3660"/>
+      <p2 x="-8840" y="-3660"/>
+    </wire>
+    <wire>
+      <p1 x="-8780" y="-3660"/>
+      <p2 x="-8740" y="-3660"/>
+    </wire>
+    <wire>
+      <p1 x="-8540" y="-3660"/>
+      <p2 x="-8520" y="-3660"/>
+    </wire>
+    <wire>
+      <p1 x="-8080" y="-3660"/>
+      <p2 x="-7780" y="-3660"/>
+    </wire>
+    <wire>
+      <p1 x="-7720" y="-3660"/>
+      <p2 x="-7660" y="-3660"/>
+    </wire>
+    <wire>
+      <p1 x="-11260" y="-3340"/>
+      <p2 x="-11060" y="-3340"/>
+    </wire>
+    <wire>
+      <p1 x="-7900" y="-3340"/>
+      <p2 x="-7580" y="-3340"/>
+    </wire>
+    <wire>
+      <p1 x="-11060" y="-3340"/>
+      <p2 x="-10960" y="-3340"/>
+    </wire>
+    <wire>
+      <p1 x="-11260" y="-3600"/>
+      <p2 x="-11060" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-10580" y="-3600"/>
+      <p2 x="-10380" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-9720" y="-3600"/>
+      <p2 x="-9560" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-9500" y="-3600"/>
+      <p2 x="-9480" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-8520" y="-3600"/>
+      <p2 x="-8500" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-8240" y="-3600"/>
+      <p2 x="-8180" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-8120" y="-3600"/>
+      <p2 x="-8080" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-7800" y="-3600"/>
+      <p2 x="-7700" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-7640" y="-3600"/>
+      <p2 x="-7600" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-10380" y="-3600"/>
+      <p2 x="-10280" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-11060" y="-3600"/>
+      <p2 x="-10960" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-8080" y="-3600"/>
+      <p2 x="-8020" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-11080" y="-3280"/>
+      <p2 x="-10940" y="-3280"/>
+    </wire>
+    <wire>
+      <p1 x="-10880" y="-3280"/>
+      <p2 x="-10860" y="-3280"/>
+    </wire>
+    <wire>
+      <p1 x="-11260" y="-3220"/>
+      <p2 x="-11180" y="-3220"/>
+    </wire>
+    <wire>
+      <p1 x="-10860" y="-3220"/>
+      <p2 x="-10840" y="-3220"/>
+    </wire>
+    <wire>
+      <p1 x="-9480" y="-3540"/>
+      <p2 x="-9460" y="-3540"/>
+    </wire>
+    <wire>
+      <p1 x="-8000" y="-3540"/>
+      <p2 x="-7900" y="-3540"/>
+    </wire>
+    <wire>
+      <p1 x="-7580" y="-3540"/>
+      <p2 x="-7560" y="-3540"/>
+    </wire>
+    <wire>
+      <p1 x="-9860" y="-3540"/>
+      <p2 x="-9820" y="-3540"/>
+    </wire>
+    <wire>
+      <p1 x="-9760" y="-3540"/>
+      <p2 x="-9720" y="-3540"/>
+    </wire>
+    <wire>
+      <p1 x="-9720" y="-3540"/>
+      <p2 x="-9700" y="-3540"/>
+    </wire>
+    <wire>
+      <p1 x="-10540" y="-3800"/>
+      <p2 x="-10520" y="-3800"/>
+    </wire>
+    <wire>
+      <p1 x="-10260" y="-3480"/>
+      <p2 x="-10240" y="-3480"/>
+    </wire>
+    <wire>
+      <p1 x="-11200" y="-3480"/>
+      <p2 x="-11180" y="-3480"/>
+    </wire>
+    <wire>
+      <p1 x="-8560" y="-3480"/>
+      <p2 x="-8520" y="-3480"/>
+    </wire>
+    <wire>
+      <p1 x="-8480" y="-3480"/>
+      <p2 x="-8380" y="-3480"/>
+    </wire>
+    <wire>
+      <p1 x="-7620" y="-3480"/>
+      <p2 x="-7560" y="-3480"/>
+    </wire>
+    <wire>
+      <p1 x="-7500" y="-3480"/>
+      <p2 x="-7460" y="-3480"/>
+    </wire>
+    <wire>
+      <p1 x="-11200" y="-3160"/>
+      <p2 x="-11180" y="-3160"/>
+    </wire>
+    <wire>
+      <p1 x="-10960" y="-3160"/>
+      <p2 x="-10940" y="-3160"/>
+    </wire>
+    <wire>
+      <p1 x="-8560" y="-3740"/>
+      <p2 x="-8520" y="-3740"/>
+    </wire>
+    <wire>
+      <p1 x="-9380" y="-3740"/>
+      <p2 x="-9340" y="-3740"/>
+    </wire>
+    <wire>
+      <p1 x="-10520" y="-3740"/>
+      <p2 x="-10500" y="-3740"/>
+    </wire>
+    <wire>
+      <p1 x="-11200" y="-3740"/>
+      <p2 x="-11180" y="-3740"/>
+    </wire>
+    <wire>
+      <p1 x="-8520" y="-3420"/>
+      <p2 x="-8500" y="-3420"/>
+    </wire>
+    <wire>
+      <p1 x="-10400" y="-3420"/>
+      <p2 x="-10380" y="-3420"/>
+    </wire>
+    <wire>
+      <p1 x="-11220" y="-3420"/>
+      <p2 x="-11180" y="-3420"/>
+    </wire>
+    <wire>
+      <p1 x="-10980" y="-3420"/>
+      <p2 x="-10940" y="-3420"/>
+    </wire>
+    <wire>
+      <p1 x="-10880" y="-3420"/>
+      <p2 x="-10840" y="-3420"/>
+    </wire>
+    <wire>
+      <p1 x="-11060" y="-3420"/>
+      <p2 x="-11040" y="-3420"/>
+    </wire>
+    <wire>
+      <p1 x="-10380" y="-3420"/>
+      <p2 x="-10340" y="-3420"/>
+    </wire>
+    <wire>
+      <p1 x="-11260" y="-3100"/>
+      <p2 x="-11060" y="-3100"/>
+    </wire>
+    <wire>
+      <p1 x="-11060" y="-3100"/>
+      <p2 x="-10960" y="-3100"/>
+    </wire>
+    <wire>
+      <p1 x="-8540" y="-3680"/>
+      <p2 x="-8520" y="-3680"/>
+    </wire>
+    <wire>
+      <p1 x="-9160" y="-3680"/>
+      <p2 x="-9120" y="-3680"/>
+    </wire>
+    <wire>
+      <p1 x="-9580" y="-3680"/>
+      <p2 x="-9560" y="-3680"/>
+    </wire>
+    <wire>
+      <p1 x="-10540" y="-3680"/>
+      <p2 x="-10500" y="-3680"/>
+    </wire>
+    <wire>
+      <p1 x="-10300" y="-3680"/>
+      <p2 x="-10260" y="-3680"/>
+    </wire>
+    <wire>
+      <p1 x="-10200" y="-3680"/>
+      <p2 x="-10160" y="-3680"/>
+    </wire>
+    <wire>
+      <p1 x="-10380" y="-3680"/>
+      <p2 x="-10360" y="-3680"/>
+    </wire>
+    <wire>
+      <p1 x="-11220" y="-3680"/>
+      <p2 x="-11180" y="-3680"/>
+    </wire>
+    <wire>
+      <p1 x="-10980" y="-3680"/>
+      <p2 x="-10940" y="-3680"/>
+    </wire>
+    <wire>
+      <p1 x="-10880" y="-3680"/>
+      <p2 x="-10840" y="-3680"/>
+    </wire>
+    <wire>
+      <p1 x="-11060" y="-3680"/>
+      <p2 x="-11040" y="-3680"/>
+    </wire>
+    <wire>
+      <p1 x="-10520" y="-3360"/>
+      <p2 x="-10500" y="-3360"/>
+    </wire>
+    <wire>
+      <p1 x="-8300" y="-3620"/>
+      <p2 x="-8280" y="-3620"/>
+    </wire>
+    <wire>
+      <p1 x="-7580" y="-3620"/>
+      <p2 x="-7560" y="-3620"/>
+    </wire>
+    <wire>
+      <p1 x="-7720" y="-3560"/>
+      <p2 x="-7700" y="-3560"/>
+    </wire>
+    <wire>
+      <p1 x="-9380" y="-3560"/>
+      <p2 x="-9340" y="-3560"/>
+    </wire>
+    <wire>
+      <p1 x="-7500" y="-3560"/>
+      <p2 x="-7460" y="-3560"/>
+    </wire>
+    <wire>
+      <p1 x="-7620" y="-3560"/>
+      <p2 x="-7560" y="-3560"/>
+    </wire>
+    <wire>
+      <p1 x="-11200" y="-3240"/>
+      <p2 x="-11180" y="-3240"/>
+    </wire>
+    <wire>
+      <p1 x="-8560" y="-3500"/>
+      <p2 x="-8520" y="-3500"/>
+    </wire>
+    <wire>
+      <p1 x="-8320" y="-3500"/>
+      <p2 x="-8300" y="-3500"/>
+    </wire>
+    <wire>
+      <p1 x="-7800" y="-3500"/>
+      <p2 x="-7780" y="-3500"/>
+    </wire>
+    <wire>
+      <p1 x="-7720" y="-3500"/>
+      <p2 x="-7660" y="-3500"/>
+    </wire>
+    <wire>
+      <p1 x="-9580" y="-3500"/>
+      <p2 x="-9560" y="-3500"/>
+    </wire>
+    <wire>
+      <p1 x="-10380" y="-3500"/>
+      <p2 x="-10240" y="-3500"/>
+    </wire>
+    <wire>
+      <p1 x="-10180" y="-3500"/>
+      <p2 x="-10160" y="-3500"/>
+    </wire>
+    <wire>
+      <p1 x="-11220" y="-3500"/>
+      <p2 x="-11200" y="-3500"/>
+    </wire>
+    <wire>
+      <p1 x="-10960" y="-3500"/>
+      <p2 x="-10940" y="-3500"/>
+    </wire>
+    <wire>
+      <p1 x="-11220" y="-3180"/>
+      <p2 x="-11180" y="-3180"/>
+    </wire>
+    <wire>
+      <p1 x="-10980" y="-3180"/>
+      <p2 x="-10940" y="-3180"/>
+    </wire>
+    <wire>
+      <p1 x="-10880" y="-3180"/>
+      <p2 x="-10840" y="-3180"/>
+    </wire>
+    <wire>
+      <p1 x="-11060" y="-3180"/>
+      <p2 x="-11040" y="-3180"/>
+    </wire>
+    <wire>
+      <p1 x="-8560" y="-3760"/>
+      <p2 x="-8520" y="-3760"/>
+    </wire>
+    <wire>
+      <p1 x="-8980" y="-3760"/>
+      <p2 x="-8960" y="-3760"/>
+    </wire>
+    <wire>
+      <p1 x="-8860" y="-3760"/>
+      <p2 x="-8840" y="-3760"/>
+    </wire>
+    <wire>
+      <p1 x="-9580" y="-3760"/>
+      <p2 x="-9560" y="-3760"/>
+    </wire>
+    <wire>
+      <p1 x="-9480" y="-3760"/>
+      <p2 x="-9460" y="-3760"/>
+    </wire>
+    <wire>
+      <p1 x="-10280" y="-3760"/>
+      <p2 x="-10260" y="-3760"/>
+    </wire>
+    <wire>
+      <p1 x="-11220" y="-3760"/>
+      <p2 x="-11200" y="-3760"/>
+    </wire>
+    <wire>
+      <p1 x="-10960" y="-3760"/>
+      <p2 x="-10940" y="-3760"/>
+    </wire>
+    <wire>
+      <p1 x="-7640" y="-3440"/>
+      <p2 x="-7600" y="-3440"/>
+    </wire>
+    <wire>
+      <p1 x="-10560" y="-3440"/>
+      <p2 x="-10480" y="-3440"/>
+    </wire>
+    <wire>
+      <p1 x="-10160" y="-3440"/>
+      <p2 x="-10140" y="-3440"/>
+    </wire>
+    <wire>
+      <p1 x="-11100" y="-3440"/>
+      <p2 x="-11080" y="-3440"/>
+    </wire>
+    <wire>
+      <p1 x="-11080" y="-3440"/>
+      <p2 x="-11040" y="-3440"/>
+    </wire>
+    <wire>
+      <p1 x="-8560" y="-3700"/>
+      <p2 x="-8520" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-8480" y="-3700"/>
+      <p2 x="-8380" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-9160" y="-3700"/>
+      <p2 x="-9120" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-9040" y="-3700"/>
+      <p2 x="-8980" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-9640" y="-3700"/>
+      <p2 x="-9560" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-9720" y="-3700"/>
+      <p2 x="-9700" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-9500" y="-3700"/>
+      <p2 x="-9480" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-10420" y="-3700"/>
+      <p2 x="-10400" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-11100" y="-3700"/>
+      <p2 x="-11080" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-9840" y="-3700"/>
+      <p2 x="-9820" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-11080" y="-3700"/>
+      <p2 x="-11040" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-10400" y="-3700"/>
+      <p2 x="-10360" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-8320" y="-3380"/>
+      <p2 x="-8260" y="-3380"/>
+    </wire>
+    <wire>
+      <p1 x="-10500" y="-3380"/>
+      <p2 x="-10480" y="-3380"/>
+    </wire>
+    <wire>
+      <p1 x="-10260" y="-3380"/>
+      <p2 x="-10240" y="-3380"/>
+    </wire>
+    <wire>
+      <p1 x="-11220" y="-3380"/>
+      <p2 x="-11200" y="-3380"/>
+    </wire>
+    <wire>
+      <p1 x="-8540" y="-3640"/>
+      <p2 x="-8520" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-7720" y="-3640"/>
+      <p2 x="-7700" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-8980" y="-3640"/>
+      <p2 x="-8960" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-9040" y="-3640"/>
+      <p2 x="-9000" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-8860" y="-3640"/>
+      <p2 x="-8840" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-10540" y="-3640"/>
+      <p2 x="-10520" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-11220" y="-3640"/>
+      <p2 x="-11200" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-7620" y="-3640"/>
+      <p2 x="-7560" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-7500" y="-3640"/>
+      <p2 x="-7460" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-9860" y="-3640"/>
+      <p2 x="-9840" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-9720" y="-3640"/>
+      <p2 x="-9580" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-9840" y="-3640"/>
+      <p2 x="-9720" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-8540" y="-3320"/>
+      <p2 x="-8220" y="-3320"/>
+    </wire>
+    <wire>
+      <p1 x="-10560" y="-3320"/>
+      <p2 x="-10360" y="-3320"/>
+    </wire>
+    <wire>
+      <p1 x="-10360" y="-3320"/>
+      <p2 x="-10260" y="-3320"/>
+    </wire>
+    <wire>
+      <p1 x="-8300" y="-3580"/>
+      <p2 x="-8280" y="-3580"/>
+    </wire>
+    <wire>
+      <p1 x="-8220" y="-3580"/>
+      <p2 x="-8180" y="-3580"/>
+    </wire>
+    <wire>
+      <p1 x="-7800" y="-3580"/>
+      <p2 x="-7780" y="-3580"/>
+    </wire>
+    <wire>
+      <p1 x="-7720" y="-3580"/>
+      <p2 x="-7660" y="-3580"/>
+    </wire>
+    <wire>
+      <p1 x="-8920" y="-3580"/>
+      <p2 x="-8860" y="-3580"/>
+    </wire>
+    <wire>
+      <p1 x="-9580" y="-3580"/>
+      <p2 x="-9560" y="-3580"/>
+    </wire>
+    <wire>
+      <p1 x="-9480" y="-3580"/>
+      <p2 x="-9460" y="-3580"/>
+    </wire>
+    <wire>
+      <p1 x="-11220" y="-3260"/>
+      <p2 x="-11200" y="-3260"/>
+    </wire>
+    <wire>
+      <p1 x="-10960" y="-3260"/>
+      <p2 x="-10940" y="-3260"/>
+    </wire>
+    <wire>
+      <p1 x="-8560" y="-3520"/>
+      <p2 x="-8540" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-7800" y="-3520"/>
+      <p2 x="-7700" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-7640" y="-3520"/>
+      <p2 x="-7600" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-9640" y="-3520"/>
+      <p2 x="-9560" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-9500" y="-3520"/>
+      <p2 x="-9480" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-10520" y="-3520"/>
+      <p2 x="-10500" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-11080" y="-3520"/>
+      <p2 x="-10940" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-10880" y="-3520"/>
+      <p2 x="-10860" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-9840" y="-3520"/>
+      <p2 x="-9820" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-9720" y="-3520"/>
+      <p2 x="-9700" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-8540" y="-3520"/>
+      <p2 x="-8520" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-11100" y="-3200"/>
+      <p2 x="-11080" y="-3200"/>
+    </wire>
+    <wire>
+      <p1 x="-11080" y="-3200"/>
+      <p2 x="-11040" y="-3200"/>
+    </wire>
+    <wire>
+      <p1 x="-10180" y="-3780"/>
+      <p2 x="-10180" y="-3720"/>
+    </wire>
+    <wire>
+      <p1 x="-10500" y="-3380"/>
+      <p2 x="-10500" y="-3360"/>
+    </wire>
+    <wire>
+      <p1 x="-10500" y="-3520"/>
+      <p2 x="-10500" y="-3460"/>
+    </wire>
+    <wire>
+      <p1 x="-8260" y="-3580"/>
+      <p2 x="-8260" y="-3380"/>
+    </wire>
+    <wire>
+      <p1 x="-11080" y="-3780"/>
+      <p2 x="-11080" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-11080" y="-3520"/>
+      <p2 x="-11080" y="-3440"/>
+    </wire>
+    <wire>
+      <p1 x="-11080" y="-3280"/>
+      <p2 x="-11080" y="-3200"/>
+    </wire>
+    <wire>
+      <p1 x="-9480" y="-3780"/>
+      <p2 x="-9480" y="-3760"/>
+    </wire>
+    <wire>
+      <p1 x="-9480" y="-3720"/>
+      <p2 x="-9480" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-9480" y="-3600"/>
+      <p2 x="-9480" y="-3580"/>
+    </wire>
+    <wire>
+      <p1 x="-9480" y="-3540"/>
+      <p2 x="-9480" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-10380" y="-3680"/>
+      <p2 x="-10380" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-10380" y="-3500"/>
+      <p2 x="-10380" y="-3420"/>
+    </wire>
+    <wire>
+      <p1 x="-10960" y="-3760"/>
+      <p2 x="-10960" y="-3660"/>
+    </wire>
+    <wire>
+      <p1 x="-10960" y="-3500"/>
+      <p2 x="-10960" y="-3400"/>
+    </wire>
+    <wire>
+      <p1 x="-10960" y="-3260"/>
+      <p2 x="-10960" y="-3160"/>
+    </wire>
+    <wire>
+      <p1 x="-10960" y="-3400"/>
+      <p2 x="-10960" y="-3340"/>
+    </wire>
+    <wire>
+      <p1 x="-10960" y="-3660"/>
+      <p2 x="-10960" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-10960" y="-3160"/>
+      <p2 x="-10960" y="-3100"/>
+    </wire>
+    <wire>
+      <p1 x="-8080" y="-3660"/>
+      <p2 x="-8080" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-8980" y="-3760"/>
+      <p2 x="-8980" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-8980" y="-3700"/>
+      <p2 x="-8980" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-10260" y="-3480"/>
+      <p2 x="-10260" y="-3380"/>
+    </wire>
+    <wire>
+      <p1 x="-10260" y="-3380"/>
+      <p2 x="-10260" y="-3320"/>
+    </wire>
+    <wire>
+      <p1 x="-7700" y="-3640"/>
+      <p2 x="-7700" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-7700" y="-3560"/>
+      <p2 x="-7700" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-10520" y="-3660"/>
+      <p2 x="-10520" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-10520" y="-3800"/>
+      <p2 x="-10520" y="-3740"/>
+    </wire>
+    <wire>
+      <p1 x="-7640" y="-3460"/>
+      <p2 x="-7640" y="-3440"/>
+    </wire>
+    <wire>
+      <p1 x="-7640" y="-3540"/>
+      <p2 x="-7640" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-7640" y="-3620"/>
+      <p2 x="-7640" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-8860" y="-3760"/>
+      <p2 x="-8860" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-8860" y="-3640"/>
+      <p2 x="-8860" y="-3580"/>
+    </wire>
+    <wire>
+      <p1 x="-8540" y="-3520"/>
+      <p2 x="-8540" y="-3460"/>
+    </wire>
+    <wire>
+      <p1 x="-8540" y="-3780"/>
+      <p2 x="-8540" y="-3720"/>
+    </wire>
+    <wire>
+      <p1 x="-8540" y="-3660"/>
+      <p2 x="-8540" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-8540" y="-3680"/>
+      <p2 x="-8540" y="-3660"/>
+    </wire>
+    <wire>
+      <p1 x="-8540" y="-3720"/>
+      <p2 x="-8540" y="-3680"/>
+    </wire>
+    <wire>
+      <p1 x="-8220" y="-3580"/>
+      <p2 x="-8220" y="-3320"/>
+    </wire>
+    <wire>
+      <p1 x="-7900" y="-3540"/>
+      <p2 x="-7900" y="-3340"/>
+    </wire>
+    <wire>
+      <p1 x="-7580" y="-3620"/>
+      <p2 x="-7580" y="-3540"/>
+    </wire>
+    <wire>
+      <p1 x="-7580" y="-3460"/>
+      <p2 x="-7580" y="-3340"/>
+    </wire>
+    <wire>
+      <p1 x="-7580" y="-3540"/>
+      <p2 x="-7580" y="-3460"/>
+    </wire>
+    <wire>
+      <p1 x="-10400" y="-3780"/>
+      <p2 x="-10400" y="-3700"/>
+    </wire>
+    <wire>
+      <p1 x="-9000" y="-3660"/>
+      <p2 x="-9000" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-10280" y="-3760"/>
+      <p2 x="-10280" y="-3660"/>
+    </wire>
+    <wire>
+      <p1 x="-10280" y="-3660"/>
+      <p2 x="-10280" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-10860" y="-3520"/>
+      <p2 x="-10860" y="-3460"/>
+    </wire>
+    <wire>
+      <p1 x="-10860" y="-3280"/>
+      <p2 x="-10860" y="-3220"/>
+    </wire>
+    <wire>
+      <p1 x="-10860" y="-3780"/>
+      <p2 x="-10860" y="-3720"/>
+    </wire>
+    <wire>
+      <p1 x="-9580" y="-3760"/>
+      <p2 x="-9580" y="-3680"/>
+    </wire>
+    <wire>
+      <p1 x="-9580" y="-3580"/>
+      <p2 x="-9580" y="-3500"/>
+    </wire>
+    <wire>
+      <p1 x="-9580" y="-3680"/>
+      <p2 x="-9580" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-9580" y="-3500"/>
+      <p2 x="-9580" y="-3460"/>
+    </wire>
+    <wire>
+      <p1 x="-8300" y="-3720"/>
+      <p2 x="-8300" y="-3620"/>
+    </wire>
+    <wire>
+      <p1 x="-8300" y="-3580"/>
+      <p2 x="-8300" y="-3500"/>
+    </wire>
+    <wire>
+      <p1 x="-7600" y="-3600"/>
+      <p2 x="-7600" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-7600" y="-3520"/>
+      <p2 x="-7600" y="-3440"/>
+    </wire>
+    <wire>
+      <p1 x="-10160" y="-3500"/>
+      <p2 x="-10160" y="-3440"/>
+    </wire>
+    <wire>
+      <p1 x="-9840" y="-3700"/>
+      <p2 x="-9840" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-9840" y="-3520"/>
+      <p2 x="-9840" y="-3460"/>
+    </wire>
+    <wire>
+      <p1 x="-11060" y="-3680"/>
+      <p2 x="-11060" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-11060" y="-3420"/>
+      <p2 x="-11060" y="-3340"/>
+    </wire>
+    <wire>
+      <p1 x="-11060" y="-3180"/>
+      <p2 x="-11060" y="-3100"/>
+    </wire>
+    <wire>
+      <p1 x="-8500" y="-3620"/>
+      <p2 x="-8500" y="-3600"/>
+    </wire>
+    <wire>
+      <p1 x="-8500" y="-3440"/>
+      <p2 x="-8500" y="-3420"/>
+    </wire>
+    <wire>
+      <p1 x="-10360" y="-3400"/>
+      <p2 x="-10360" y="-3320"/>
+    </wire>
+    <wire>
+      <p1 x="-9720" y="-3700"/>
+      <p2 x="-9720" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-9720" y="-3780"/>
+      <p2 x="-9720" y="-3720"/>
+    </wire>
+    <wire>
+      <p1 x="-9720" y="-3600"/>
+      <p2 x="-9720" y="-3540"/>
+    </wire>
+    <wire>
+      <p1 x="-9720" y="-3520"/>
+      <p2 x="-9720" y="-3460"/>
+    </wire>
+    <wire>
+      <p1 x="-7800" y="-3600"/>
+      <p2 x="-7800" y="-3580"/>
+    </wire>
+    <wire>
+      <p1 x="-7800" y="-3520"/>
+      <p2 x="-7800" y="-3500"/>
+    </wire>
+    <wire>
+      <p1 x="-8000" y="-3560"/>
+      <p2 x="-8000" y="-3540"/>
+    </wire>
+    <wire>
+      <p1 x="-8000" y="-3540"/>
+      <p2 x="-8000" y="-3520"/>
+    </wire>
+    <wire>
+      <p1 x="-11200" y="-3500"/>
+      <p2 x="-11200" y="-3480"/>
+    </wire>
+    <wire>
+      <p1 x="-11200" y="-3400"/>
+      <p2 x="-11200" y="-3380"/>
+    </wire>
+    <wire>
+      <p1 x="-11200" y="-3760"/>
+      <p2 x="-11200" y="-3740"/>
+    </wire>
+    <wire>
+      <p1 x="-11200" y="-3660"/>
+      <p2 x="-11200" y="-3640"/>
+    </wire>
+    <wire>
+      <p1 x="-11200" y="-3260"/>
+      <p2 x="-11200" y="-3240"/>
+    </wire>
+    <wire>
+      <p1 x="-11200" y="-3160"/>
+      <p2 x="-11200" y="-3140"/>
+    </wire>
+  </wires>
+  <measurementOrdering/>
+</circuit>
